@@ -1,38 +1,30 @@
-<h1 align="center">
-  <img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=600&center=true&width=435&color=22C55E&lines=Hello%2C+There!;I'm+Nicolle+Kalinne...;Feel+free+to+look+around"
-  alt="Hello, There! I'm Nicolle Kalinne. Feel free to look around"
-/>
-</h1>
+# Olá! Eu sou a Nicolle Kalinne 👋
 
-<ul>
-  <li>💻&nbsp; Passionate about software development and constantly improving my skills</li>
-  <li>🧠&nbsp; Computer Science student: 6/8</li>
-  <li>⚙️&nbsp; Dev Full-Stack</li>
-  <li>📫&nbsp; How to reach me:
-    <a href="mailto:nicollesousalima@gmail.com">nicollesousalima@gmail.com</a>
-  </li>
-  <li>🔗&nbsp; LinkedIn:
-    <a href="https://www.linkedin.com/in/nicolle-kalinne-839186306/">NicolleKalinne</a>
-  </li>
-</ul>
+Estudante de **Ciência da Computação** no CEUB (formatura prevista para dez/2027), em busca de estágio em **Desenvolvimento de Software**. Também me interesso por **Cibersegurança** e **Inteligência Artificial**.
 
-<h2 align="center">⚡ Stats ⚡</h2>
+Gosto de usar código para resolver problemas reais, de rotas logísticas a sites para pequenos negócios.
 
-<p align="center">
-  <img
-  src="https://github-stats-extended.vercel.app/api?username=NicolleKalinneLima&include_all_commits=true&count_private=true&show_icons=true&theme=transparent&title_color=22C55E&icon_color=22C55E&text_color=8b8b8b&bg_color=00000000&hide_border=true&cache_seconds=86400&custom_title=NicolleKalinneLima%27s%20Github%20Stats"
-  alt="My Stats"
-  />
-  <img
-  src="https://streak-stats.demolab.com?user=NicolleKalinneLima&theme=transparent&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&currStreakNum=22C55E&sideNums=22C55E&sideLabels=22C55E&dates=8B8B8B&background=00000000&hide_border=true"
-  alt="My Streak"
-/>
-</p>
+## 🛠️ Tecnologias
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=NicolleKalinneLima&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact&cache_seconds=86400"
-    alt="Top Languages"
-  />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+## 📂 Projetos
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [**Grafando**](https://github.com/NicolleKalinneLima/Grafando) | Algoritmos de grafos aplicados a problemas reais: Kruskal (menor custo de rede), Dijkstra (rotas logísticas) e coloração (agenda de provas sem conflito) | Python |
+| [**HomePadaria**](https://github.com/NicolleKalinneLima/HomePadaria) | Site responsivo de uma padaria, com cardápio, marmitas da semana e kits festa. [Ver no ar](https://nicollekalinnelima.github.io/HomePadaria/) | HTML, CSS |
+
+🚧 **Em construção:** um app web full-stack com Python (FastAPI), PostgreSQL e JavaScript, com login seguro e visualização de rotas em grafos.
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolle-kalinne-839186306/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nicollesousalima@gmail.com)
